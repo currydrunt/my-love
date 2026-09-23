@@ -200,3 +200,4 @@ constexpr uint64_t Equipment = 0x420
 constexpr uint64_t EquipmentItems = 0x578
 constexpr uint64_t Durability = 0x1E4
 constexpr uint64_t StackCount = 0x40
+constexpr uint64_t ActorsForGC = 0x1A0
