@@ -1,10 +1,3 @@
-// 名字索引解密:
-DWORD Decrypt::CIndex(DWORD value)
-{
-    const DWORD xored = value ^ 0xF6A4E94C;
-    return (((xored << 1) & 0xFFFF0000) ^ _rotr(xored, 15)) ^ 0xA7C3C78B;
-}
-
 constexpr uint64_t XenuineDecrypt = 0x122F0228;
 constexpr uint64_t UWorld = 0x140DB0F8;
 constexpr uint64_t PhysxSDK = 0x139F3148;
